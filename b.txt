@@ -1,0 +1,3 @@
+I'm a final-year B.Tech Artificial Intelligence & Data Science student (2027), interested in building practical solutions with machine learning, data science, and AI.
+I enjoy working with real-world datasets, finding patterns in data, developing predictive models, and turning experiments into usable applications. My focus is on learning by building — from data preprocessing and model development to APIs, dashboards, and deployment.
+---
